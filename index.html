@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Living on the Great Plains: An Interactive Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .vocab-term {
+            color: #2563eb; /* blue-600 */
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: underline;
+            text-decoration-style: dotted;
+        }
+        .modal-backdrop {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 50;
+        }
+        .modal-content {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            width: 90%;
+            position: relative;
+        }
+        .modal-close {
+            position: absolute;
+            top: 0.5rem;
+            right: 1rem;
+            font-size: 2rem;
+            font-weight: bold;
+            cursor: pointer;
+            color: #6b7280; /* gray-500 */
+        }
+        .modal-close:hover {
+            color: #1f2937; /* gray-800 */
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="container mx-auto p-4 sm:p-8 max-w-4xl">
+        <header class="text-center mb-10">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-2">Living on the Great Plains</h1>
+            <p class="text-lg text-gray-600">How Inventions & Innovations Helped</p>
+        </header>
+
+        <main class="bg-white p-6 sm:p-10 rounded-lg shadow-lg space-y-8 text-lg leading-relaxed">
+            <p>
+                In the 1800s, many people moved to the <span class="vocab-term" data-term="Great Plains" data-def="A vast, flat, and dry grassland region in the central United States and Canada, known for its harsh weather conditions." data-img="https://iili.io/K3SKU0u.jpg">Great Plains</span> to start a new life. The land was wide and open, but it was also dry, windy, and hard to farm. Life was tough, but new <span class="vocab-term" data-term="Inventions and Innovations" data-def="New tools, devices, or methods (inventions) and new ways of adapting to one's surroundings (innovations) that solve problems.">inventions and innovations</span> helped people survive and build homes there.
+            </p>
+
+            <!-- Section for Sod Houses -->
+            <section>
+                <h2 class="text-2xl font-bold mb-4 border-b pb-2">Sod Houses</h2>
+                <p>
+                    People on the Great Plains built <span class="vocab-term" data-term="Sod Houses" data-def="Homes constructed from blocks of sod, which is grass and the soil beneath it held together by roots. They were also called 'soddies'." data-img="https://iili.io/K38U6AB.jpg">sod houses</span> to survive because there weren’t many trees for wood. Without wood, houses couldn’t be built. Sod is thick grass with roots and soil that holds together like bricks. People cut blocks of sod and stacked them to make walls. Sod houses were usually one room and damp because of the soil. The wood people had was used for windowsills and/or doorways. Because it was small, people spent most of their time outdoors and only used their sod houses to sleep or take a break from the sun. These houses were strong, kept people warm in winter and cool in summer, and gave families shelter from storms. Sod houses were a way people <span class="vocab-term" data-term="Adapted" data-def="To adjust or change to become better suited to a new environment or different conditions.">adapted</span> to an environment and created a life on the Great Plains.
+                </p>
+            </section>
+
+            <!-- Section for Dry Farming -->
+            <section>
+                <h2 class="text-2xl font-bold mb-4 border-b pb-2">Dry Farming</h2>
+                <p>
+                    <span class="vocab-term" data-term="Dry Farming" data-def="A farming technique for growing crops in dry areas without irrigation. It involves planting seeds deep in the ground and spacing plants far apart to conserve water." data-img="https://iili.io/K38ALwg.jpg">Dry farming</span> helped people survive in the Great Plains by teaching them how to grow crops that did not need much water. Farmers had to try new ideas because the land was very dry and didn’t get a lot of rain. They found that if you planted deeper into the soil, the seeds and plants were protected and could survive. Dry farming has two parts. Farmers planted seeds deep in the soil to reach the moisture. They also spaced plants further apart so they wouldn’t take water from each other. Dry farming helped people grow food even in tough conditions.
+                </p>
+            </section>
+
+            <!-- Section for Steel Plow -->
+            <section>
+                <h2 class="text-2xl font-bold mb-4 border-b pb-2">Steel Plow</h2>
+                <p>
+                    The soil on the Great Plains was thick with roots and very hard to break through. Because farmers needed to dig deeper and cut through tougher soil, wooden plows would snap or get stuck in the ground. In 1837, John Deere invented the <span class="vocab-term" data-term="Steel Plow" data-def="A strong and sharp plow made of steel, invented by John Deere. It was able to cut through the tough, root-filled soil of the Great Plains." data-img="https://iili.io/K38rgTB.jpg,https://iili.io/K386fKg.jpg">steel plow</span>. It was strong and sharp enough to cut through the tough soil. This made it much easier for farmers to plant crops like wheat, corn, and oats. The steel plow helped turn the Great Plains into farmland.
+                </p>
+            </section>
+            
+            <!-- Section for Wheat Farming -->
+            <section>
+                <h2 class="text-2xl font-bold mb-4 border-b pb-2">Wheat Farming</h2>
+                <p>
+                    <span class="vocab-term" data-term="Wheat Farming" data-def="The practice of growing wheat, a grain that could thrive in the dry conditions of the Great Plains. It became a major source of food and income for settlers." data-img="https://iili.io/K38PgTl.jpg">Wheat farming</span> helped people survive in the Great Plains because it gave them a way to grow food in a tough environment. The land was dry and flat, but Russian wheat could grow with less rain. It took years to find something that survived well in the Great Plains because it had to be planted deeper into the soil. Families planted wheat to feed themselves and sold extra wheat to earn money. This money helped them build homes and buy supplies. Today the Great Plains is still known as <span class="vocab-term" data-term="America’s Breadbasket" data-def="A nickname for the Great Plains region because of the vast amount of wheat and other grains grown there, which feeds much of the country.">America’s Breadbasket</span> because of the amount of wheat grown there.
+                </p>
+            </section>
+            
+            <!-- Section for Windmills -->
+            <section>
+                <h2 class="text-2xl font-bold mb-4 border-b pb-2">Windmills</h2>
+                <p>
+                    Water was hard to find on the Great Plains. There were few rivers or streams, and rain didn’t fall often. <span class="vocab-term" data-term="Windmills" data-def="Machines that use wind power to turn blades, which operate a pump to bring water up from deep underground wells." data-img="https://iili.io/K38QxnV.jpg">Windmills</span> helped solve this problem. First farmers had to dig deep enough to get to the water beneath the soil. Then they used the power of the wind to operate a pump that pushes the water from deep under the soil to the surface. Farmers used this water for drinking, cooking, watering crops, and taking care of animals. Windmills made it possible to survive far away from rivers or lakes.
+                </p>
+            </section>
+            
+            <!-- Section for Cattle Ranches -->
+            <section>
+                <h2 class="text-2xl font-bold mb-4 border-b pb-2">Cattle Ranches</h2>
+                <p>
+                    <span class="vocab-term" data-term="Cattle Ranches" data-def="Large farms dedicated to raising large herds of cattle for meat, leather, and other products." data-img="https://iili.io/K38tMps.jpg">Cattle ranches</span> provided food, jobs, and money for people on the Great Plains. Ranchers raised large numbers of cattle. The cattle were used for meat, leather, and other things. <span class="vocab-term" data-term="Vaqueros" data-def="Spanish for 'cowboy'. They were skilled horsemen who managed cattle on ranches, originating from Mexico.">Vaqueros</span> (or cowboys) helped take care of the cattle. When the cattle were ready to be sold for food, the vaqueros moved the cattle from ranches in Texas to railroads further north. Cattle were sold in eastern cities at a higher price because beef was less available. With cattle ranching, families earned money, and towns started to grow around the railroads. Cattle ranching turned the wide-open plains into a place where people could work and build a life.
+                </p>
+            </section>
+            
+            <!-- Section for Barbed Wire -->
+            <section>
+                <h2 class="text-2xl font-bold mb-4 border-b pb-2">Barbed Wire</h2>
+                <p>
+                    Farmers had a hard time keeping animals in one place because of the open plains. Wood for fences was hard to find on the Great Plains because there were no trees. Building wooden fences took a lot of money because the lumber (wood) was shipped in from other places. In 1874, <span class="vocab-term" data-term="Barbed Wire" data-def="Inexpensive fencing made of twisted strands of metal wire with sharp points, or barbs, at regular intervals." data-img="https://iili.io/K38DZil.jpg">barbed wire</span> was invented by a farmer who wanted to protect his crops. It was made of twisted metal with sharp points. It was cheap, easy to put up, and strong enough to keep animals from escaping or entering farming fields. Barbed wire helped farmers protect their crops and animals and created a clear boundary between people’s land.
+                </p>
+            </section>
+
+            <section class="border-t pt-8 mt-8">
+                <h2 class="text-2xl font-bold mb-4">Conclusion</h2>
+                <p>
+                    These inventions and innovations changed life on the Great Plains. They helped people build farms, grow food, and create new communities. Thanks to these tools, the Great Plains became a place where families could live safely and successfully.
+                </p>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modal for Vocabulary Definitions -->
+    <div id="vocab-modal" class="modal-backdrop hidden">
+        <div class="modal-content">
+            <span class="modal-close" id="modal-close-btn">&times;</span>
+            <div id="modal-image-container" class="flex flex-col sm:flex-row gap-4 mb-4"></div>
+            <h3 id="modal-term" class="text-2xl font-bold mb-4"></h3>
+            <p id="modal-definition" class="text-gray-700"></p>
+        </div>
+    </div>
+
+    <script>
+        // Get all elements that are vocabulary terms
+        const vocabTerms = document.querySelectorAll('.vocab-term');
+        
+        // Get the modal and its components
+        const modal = document.getElementById('vocab-modal');
+        const modalImageContainer = document.getElementById('modal-image-container');
+        const modalTerm = document.getElementById('modal-term');
+        const modalDefinition = document.getElementById('modal-definition');
+        const closeModalBtn = document.getElementById('modal-close-btn');
+
+        // Function to open the modal
+        function openModal(term, definition, imageUrl) {
+            // Clear any previous images from the container
+            modalImageContainer.innerHTML = '';
+
+            // If an image URL (or URLs) is provided...
+            if (imageUrl) {
+                // Split the string of URLs by the comma into an array
+                const urls = imageUrl.split(',');
+
+                // Loop through each URL in the array
+                urls.forEach(url => {
+                    // Create a new image element
+                    const img = document.createElement('img');
+                    img.src = url.trim(); // Use trim() to remove any whitespace
+                    img.alt = term + " illustration";
+                    img.className = "w-full h-auto rounded-lg shadow-md";
+                    // Add the new image to the container
+                    modalImageContainer.appendChild(img);
+                });
+                modalImageContainer.classList.remove('hidden');
+            } else {
+                // Otherwise, hide the image container
+                modalImageContainer.classList.add('hidden');
+            }
+            
+            modalTerm.textContent = term;
+            modalDefinition.textContent = definition;
+            modal.classList.remove('hidden');
+        }
+
+        // Function to close the modal
+        function closeModal() {
+            modal.classList.add('hidden');
+        }
+
+        // Add a click event listener to each vocabulary term
+        vocabTerms.forEach(term => {
+            term.addEventListener('click', () => {
+                const termText = term.dataset.term;
+                const definitionText = term.dataset.def;
+                const imageUrl = term.dataset.img; // Get the image URL(s) from the data-img attribute
+                openModal(termText, definitionText, imageUrl); // Pass all info to the modal
+            });
+        });
+
+        // Add click event listeners to close the modal
+        closeModalBtn.addEventListener('click', closeModal);
+        modal.addEventListener('click', (event) => {
+            // Close the modal only if the backdrop is clicked, not the content inside
+            if (event.target === modal) {
+                closeModal();
+            }
+        });
+
+        // Also close the modal if the user presses the Escape key
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && !modal.classList.contains('hidden')) {
+                closeModal();
+            }
+        });
+    </script>
+
+</body>
+</html>
